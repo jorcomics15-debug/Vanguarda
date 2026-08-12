@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), sans-serif;
+  --font-display: var(--font-display), sans-serif;
+  --color-gold-50: #FFFDF0;
+  --color-gold-100: #FFF9CC;
+  --color-gold-400: #FAD02C;
+  --color-gold-500: #F5B814;
+  --color-gold-600: #E2A814;
+  --color-brand-dark: #0B0B0C;
+}
+
+/* Base custom styles for sleek scrollbars and typography scale */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E6E6E5;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CCCCCC;
+}

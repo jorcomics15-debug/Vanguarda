@@ -1,0 +1,6 @@
+{
+  "name": "Vanguarda Cast",
+  "description": "A maior plataforma de talentos e casting da indústria criativa.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
